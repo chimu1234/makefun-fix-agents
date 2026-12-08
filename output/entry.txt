@@ -1,0 +1,1 @@
+Before calling any library function, read the installed version's documentation and quote the exact signature you will use; never invent an API from memory.
